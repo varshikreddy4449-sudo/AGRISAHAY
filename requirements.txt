@@ -9,4 +9,8 @@ pypdf
 speechrecognition
 pandas
 streamlit-mic-recorder
+pandas
 edge-tts
+pydub
+Pillow
+reportlab
